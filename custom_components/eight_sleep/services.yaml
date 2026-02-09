@@ -147,6 +147,8 @@ set_routine_bedtime:
         time:
 
 set_one_off_alarm:
+  name: Set One-Off Alarm
+  description: Sets a one-off alarm for the specified time. This replaces any existing one-off alarms.
   target:
     entity:
       integration: eight_sleep
@@ -201,3 +203,19 @@ set_one_off_alarm:
           min: -100
           max: 100
           unit_of_measurement: "°"
+
+clear_one_off_alarms:
+  name: Clear One-Off Alarms
+  description: Clears all one-off alarms for the user. Use this to fix corrupted alarm data that may be causing the bed side to turn off unexpectedly.
+  target:
+    entity:
+      integration: eight_sleep
+      domain: sensor
+
+refresh_data:
+  name: Refresh Data
+  description: Force refresh all Eight Sleep data from the API.
+  target:
+    entity:
+      integration: eight_sleep
+      domain: sensor

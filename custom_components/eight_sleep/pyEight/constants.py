@@ -18,7 +18,7 @@ DATE_FORMAT = "%Y-%m-%d"
 DEFAULT_HEADERS = {
     "content-type": "application/json",
     "connection": "keep-alive",
-    "user-agent": "okhttp/4.9.3",
+    "user-agent": "Eight Sleep/3.20.0 (iPhone; iOS 17.4; Scale/3.00)",
     "accept-encoding": "gzip",
     "accept": "application/json",
     ":authority": "client-api.8slp.net",
@@ -34,9 +34,9 @@ TOKEN_TIME_BUFFER_SECONDS = 120
 
 
 DEFAULT_API_HEADERS = {
-    "content-type": "application/json",
+    "content-type": "application/json; charset=UTF-8",
     "connection": "keep-alive",
-    "user-agent": f"Home Assistant {__version__}",
+    "user-agent": "Eight Sleep/3.20.0 (iPhone; iOS 17.4; Scale/3.00)",
     "accept-encoding": "gzip",
     "accept": "application/json",
     "host": "app-api.8slp.net",
@@ -45,7 +45,7 @@ DEFAULT_API_HEADERS = {
 
 DEFAULT_AUTH_HEADERS = {
     "content-type": "application/json",
-    "user-agent": f"Home Assistant {__version__}",
+    "user-agent": "Eight Sleep/3.20.0 (iPhone; iOS 17.4; Scale/3.00)",
     "accept-encoding": "gzip",
     "accept": "application/json",
 }

@@ -413,3 +413,7 @@ class EightSleepBaseEntity(CoordinatorEntity[DataUpdateCoordinator]):
                 thermal_level=thermal_level,
             )
         )
+
+    async def async_clear_one_off_alarms(self) -> None:
+        """Clear all one-off alarms (useful for fixing corrupted alarm data)."""
+        await self._generic_service_call(self._user_obj.clear_one_off_alarms)
